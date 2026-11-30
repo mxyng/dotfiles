@@ -33,11 +33,12 @@ return {
 
 		for server, settings in pairs({
 			astro = {},
-			clangd = {},
-			copilot = { telemetry = { telemetryLevel = "off", }, },
-			gopls = { gopls = { staticcheck = true, gofumpt = true, }, },
+			-- clangd = {},
+			-- copilot = { telemetry = { telemetryLevel = "off", }, },
+			-- gopls = { gopls = { staticcheck = true, gofumpt = true, }, },
 			lua_ls = {},
-			pyright = { python = { pythonPath = '.venv/bin/python', }, },
+			-- pyright = { python = { pythonPath = '.venv/bin/python', }, },
+			ty = {},
 			ruff = {},
 			rust_analyzer = {},
 			tailwindcss = {},
