@@ -41,7 +41,7 @@ return {
 			ty = {},
 			ruff = {},
 			rust_analyzer = {},
-			tailwindcss = {},
+			-- tailwindcss = {},
 			tsgo = {},
 			zls = {},
 		}) do

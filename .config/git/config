@@ -83,3 +83,9 @@
 
 [feature]
     experimental = true
+
+[includeif "gitdir:~/git/ollama/"]
+    path = ~/.config/git/ollama
+
+[includeif "gitdir:~/git/ramp/"]
+    path = ~/.config/git/ramp
