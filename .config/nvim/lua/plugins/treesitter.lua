@@ -4,26 +4,28 @@ return {
 		lazy = false,
 		build = ":TSUpdate",
 		opts = {
-			'vim',
+			'astro',
 			'bash',
-			'json',
-			'yaml',
-			'toml',
 			'c',
+			'dockerfile',
 			'go',
 			'gotmpl',
-			'python',
 			'javascript',
-			'typescript',
-			'make',
-			'dockerfile',
+			'json',
+			'jsonnet',
 			'lua',
+			'make',
+			'python',
 			'rust',
-			'astro',
+			'toml',
+			'typescript',
+			'vim',
+			'yaml',
 			'zig',
 		},
 		config = function(_, opts)
 			require('nvim-treesitter').install(opts)
+			vim.treesitter.language.register("javascript", "jsonnet")
 			vim.api.nvim_create_autocmd('FileType', {
 				pattern = opts,
 				callback = function()
